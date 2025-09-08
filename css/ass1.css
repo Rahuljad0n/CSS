@@ -1,0 +1,32 @@
+div{
+  font-family: Georgia;
+  background-color: wheat;
+}
+  p{
+    background-color:#A52A2A;
+    color : red;
+    text-align:center;
+    line-height:30px;
+  }
+ h1{
+  text-align:center;
+  text-decoration:underline;
+
+ }
+ h3{
+  text-align:center;
+  color:black;
+ }
+ h4{
+  text-align:center;
+  color:#000000;
+
+ }
+ a{
+   text-decoration:none;
+   color:green;
+ }
+ button{
+  background-color:white;
+  color:blueviolet;
+ }

@@ -1,0 +1,20 @@
+/* #box{
+    height: 150px;
+    width: 300px;
+    background-color: gray;
+    border: 5px dotted black ;
+    margin: 20px 1em 40% 2em;
+    padding: 1em;
+} */
+/* .rj{
+    height: 100px;
+    width: 100px;
+    background-color: pink;
+    border: 2x solid black;
+    border-radius: 50%;
+    display: inline-block;
+} */
+ li{
+    display: inline;
+
+ }

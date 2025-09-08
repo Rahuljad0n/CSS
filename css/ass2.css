@@ -1,0 +1,31 @@
+*{
+    text-align: center;
+}
+#maintopic{
+    color:blue;
+}
+h1,h3,h5{
+    font-style: georgia;
+}
+div button{
+    background-color: purple;
+    color: azure;
+}
+.content{
+    background-color: cornflowerblue;
+    color: azure;
+}
+button:hover{
+    background-color: yellow;
+    color:blue;
+}
+p:nth-of-type(odd){
+     background-color: yellow;
+     color: brown;
+}
+h1::first-letter{
+    color: red;
+}
+#yes:checked + level{
+    color: darkgreen;
+}
